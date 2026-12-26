@@ -1,3 +1,4 @@
 # Router Guide
 
 - **2026-12-24**: Checked router behaviour after recent changes.
+- **2026-12-26**: Listed open questions about router.
